@@ -1,7 +1,7 @@
 ## Hi there 👋
-This is my first Git Repository.
-
-Author:- Jasmeet
+I'm Jasmeet, a college student from India.
+<br>
+Nice to meet you.
 
 
 <!--
